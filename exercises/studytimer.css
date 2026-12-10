@@ -1,0 +1,209 @@
+  
+  
+  button {
+  font-size: 25px ;
+  padding-inline: 20px;
+  border-radius: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+  background-color: rgb(246, 170, 200);
+   
+}
+
+.backgroundss {
+  display: flex;
+margin-left: 25px;
+margin-right: 250px;
+  padding: 10px;}
+
+/* sticky notes */
+*{
+  margin:auto;
+  padding:0;
+}
+
+
+.darkBlue {
+    position:absolute;
+  background-color: rgb(246, 170, 200);
+  width:280px;
+  height:280px;
+  font-size:20px;
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-indent:1px;
+  -webkit-box-shadow: 1px 1px 10px #888888;
+  box-shadow: 1px 1px 10px #090909;
+}
+
+
+.lightBlue {
+ width:280px;
+ height:280px;
+ background-color:rgb(251, 199, 220);
+ margin-top:1px;
+}
+
+  
+textarea {
+  margin-left:2px;
+  
+  margin-top:5px;
+    background-color:transparent;
+    border:none;
+    overflow: hidden;
+    outline:none;
+   
+}
+
+
+.index {
+    z-index: 5;
+}
+
+
+.close {
+  border: thin solid black;
+  width:7px;
+  height:7px;
+  padding:0;
+  line-height:2pt;
+  float:right;
+    margin-top:3px;
+    margin-right:2px;
+    font-size:13px;
+}
+
+/* timer */
+html {
+  font-family: "Fira Sans", sans-serif;
+  font-size: 30px;
+  letter-spacing: 0.8px;
+  min-height: 50vh;
+  color: #d7f7f6;
+  
+}
+
+
+h1 {
+  margin-left: -65px;
+  color: #d7f7f6;
+  white-space: nowrap;
+}
+
+
+p {
+  margin: 0;
+}
+
+
+.app-message {
+  height: 20px;
+  margin: 10px auto 20px auto;
+}
+
+
+.app-container {
+  width: 150px;
+  height: 420px;
+  margin: 40px auto;
+  text-align: center;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+
+.app-circle {
+  position: relative;
+  margin: 0 auto;
+  margin-left: -125px;
+  width: 200px;
+  height: 200px;
+
+}
+
+
+.circle-shape {
+  pointer-events: none;
+}
+
+
+.semi-circle {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  box-sizing: border-box;
+  border: solid 15px;
+
+}
+
+
+
+.left-side {
+  top: 0;
+  left: 0;
+  transform-origin: right center;
+  transform: rotate(0deg);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-right: none;
+  z-index: 1;
+}
+
+
+.right-side {
+  top: 0;
+  left: 100px;
+  transform-origin: left center;
+  transform: rotate(0deg);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-left: none;
+}
+
+
+.circle {
+  border-color:rgb(246, 170, 200);
+}
+
+
+.circle-mask {
+  border-color: black;
+}
+
+
+.app-counter-box {
+  font-family: "Droid Sans Mono", monospace;
+  font-size: 400%;
+  position: relative;
+  top: 50px;
+  color: #d8e9ef;
+  margin-left: 50px;
+}
+
+
+.btn-start {
+  position: relative;
+  top: 50px;
+  font-size: 300%;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  background: none;
+  outline: none;
+  color: #d8e9ef;
+  margin-left: 80px;
+}
+
+
+button:hover {
+  color: #0f293203;
+}
+.circle-shape {
+  position: absolute;
+  border-radius: 100px;
+  width: 450px;
+  height: 350px;
+  background-color:rgba(249, 81, 142, 0.355);
+}
+/* sounds */ 
+.controls {display: flex;}

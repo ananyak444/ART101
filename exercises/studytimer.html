@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+   <!-- All techy stuff goes here, inside HEAD -->
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!-- Overall title of your page -->
+   <title>CLOCKED IN</title>
+   <!-- Link to external CSS file -->
+   <link rel="stylesheet" href="backgrounds.css">
+   <!-- jQuery library -->
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+   <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/jquery-ui.js"></script>
+   <!-- Link to external JavaScript file -->
+   <script src="backgrounds.js" DEFER></script>
+   
+
+</head>
+<body>
+<div class="backgroundss">
+    <div id="div1">
+        <button id="play-forest" type="button">forest</button>
+        <img id= "forestbg" src="forestbg.jpg" style="display:none">
+        <img id="forestbg2" src="forestbg2.jpg" style="display:none">
+        <img id="forestbg3" src="forestbg3.jpg" style="display:none">
+    </div>
+
+    
+    <div id="div2">
+        <button id="play-beach" type="button">beach</button>
+        <img id="beachbg" src="beachbg.jpg" style="display:none">
+        <img id="beachbg2" src="beachbg2.jpg" style="display:none">
+        <img id="beachbg3" src="beachbg3.jpg" style="display:none">
+    </div>
+    
+    <div id="div3">
+        <button id="play-city" type="button">city</button>
+        <img id="citybg" src="citybg.jpg" style="display:none">
+        <img id="citybg2" src="citybg2.jpg" style="display:none">
+        <img id="citybg3" src="citybg3.jpg" style="display:none">
+    </div>
+
+    <div id="div4">
+      <button id="play-cafe" type="button">cafe</button>
+        <img id="cafebg" src="cafebg.jpg" style="display:none">
+        <img id="cafebg2" src="cafebg2.jpg" style="display:none">
+        <img id="cafebg3" src="cafebg3.jpg" style="display:none"> 
+    </div>
+    
+    <div class="controls">
+        <button id="pause-button" type="button">pause</button>
+    </div>
+
+   <div id="div5"></div>
+    <button id="note-button"> new sticky note </button>
+   <div id="one"> 
+  
+  </div>
+
+   <!---sounds-->
+<div class="sounds"> 
+    <audio id="beach" src="beach.mp3" preload="metadata"></audio>
+    <audio id="forest" src="forest.mp3" preload="metadata"></audio>
+    <audio id="cafe" src="cafe.mp3" preload="metadata"></audio>
+    <audio id="city" src="city.mp3" preload="metadata"></audio>
+</div>
+
+   
+   
+</div>
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=EG+Garamond:wght@400;500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="backgrounds.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="backgrounds.js" defer></script>
+  <title>Timer</title>
+   
+
+<div class="app-container">
+  <h1>Clocked In</h1>
+  
+  <div class="app-circle">
+    <div class="circle-shape">
+      <div class="semi-circle right-side circle-mask"></div>
+      <div class="semi-circle right-side circle"></div>
+      <div class="semi-circle left-side circle-mask"></div>
+      <div class="semi-circle left-side circle"></div>
+    </div>
+    <div class="app-counter-box">
+      <p><span class="minutes">25</span>:<span class="seconds">00</span></p>
+    </div>
+    <button class="btn-start">start</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+</body>

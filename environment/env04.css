@@ -26,7 +26,7 @@ p {
   left: 20px;
   z-index: 1000; /* Keeps it above other page elements */
 }
-/* Add a hover effect */
+/* Add a hover effect ! */
 .Ostar:hover {
   opacity: 0.8;
   transform: scale(1.05);

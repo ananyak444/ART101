@@ -6,9 +6,30 @@ p {
     color: #f8f5ba;
     font-family: sans-serif;
 }
-img {float: right ; }
-img {
-    width: 200px;
+
+.Ostar {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; /* Shows the hand icon on hover */
+}
+
+.Ostar img {
+  display: block;
+  width: 250px; /* Adjust size as needed */
+  height: auto;
+}
+
+.Ostar {
+  position: fixed;
+  top: 250px;
+  left: 20px;
+  z-index: 1000; /* Keeps it above other page elements */
+}
+/* Add a hover effect */
+.Ostar:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
 }
 
 

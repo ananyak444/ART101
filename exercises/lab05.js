@@ -31,9 +31,14 @@ $("#good-button").click(function (){
     $("#good-button").html( buttonText ); 
 })
   
-$("#good-button").click(function (askNumber) {
+$("#good-button").click(function() {
     askNumber(5);
     if (userNumber = 5) {$("#output").html("You got it!")};
     
 });
 
+$("#good-button").click(function() {
+    askNumber(5);
+    if (userNumber != 5) {$("#output").html("Noooooope")};
+    
+});

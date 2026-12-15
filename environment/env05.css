@@ -1,0 +1,139 @@
+body {
+    background-image: url("pool.jpg");
+    padding: 5px;
+}
+p {
+    color: #f8f5ba;
+    font-family: sans-serif;
+}
+
+
+.play-beach {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; 
+}
+
+.play-beach img {
+  display: block;
+  width: 100px; 
+  height: auto;
+}
+
+.play-beach {
+  position: fixed;
+  top: 50px;
+  right: 50px;
+  z-index: 1000; 
+}
+.play-beach:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+
+.Ostar {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; /* Shows the hand icon on hover */
+}
+
+.Ostar img {
+  display: block;
+  width: 250px; /* Adjust size as needed */
+  height: auto;
+}
+
+.Ostar {
+  position: fixed;
+  top: 250px;
+  left: 20px;
+  z-index: 1000; /* Keeps it above other page elements */
+}
+/* Add a hover effect ! */
+.Ostar:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+
+.seaA {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; /* Shows the hand icon on hover */
+}
+
+.seaA img {
+  display: block;
+  width: 300px; /* Adjust size as needed */
+  height: auto;
+}
+
+.seaA {
+  position: fixed;
+  top: 20px;
+  left: 30px;
+  z-index: 1000; /* Keeps it above other page elements */
+}
+/* Add a hover effect */
+.seaA:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+
+.seaU {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; 
+}
+
+.seaU img {
+  display: block;
+  width: 250px; 
+  height: auto;
+}
+
+.seaU {
+  position: fixed;
+  top: 30px;
+  left: 150px;
+  z-index: 1000; 
+}
+.seaU:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.seaH {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer; 
+}
+
+.seaH img {
+  display: block;
+  width: 260px; 
+  height: auto;
+}
+
+.seaH {
+  position: fixed;
+  top: 30px;
+  left: 320px;
+  z-index: 1000; 
+}
+.seaH:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+
+
+
+

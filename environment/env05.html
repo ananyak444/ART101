@@ -47,12 +47,24 @@ body {
   <img src="seaH.png" alt="Describe what the button does">
 </button>;
 
-<div class="sound"> 
-    <audio id="beach" src="beach.mp3" preload="metadata"></audio>
-    <button class="play-beach", id="play-beach" type="button">Sounds of the Sea
-        <img src="sound.png" alt="Describe what the button does">
-    </button>
-</div>
+
 
 </div>
 
+<audio id="beach" src="beach.mp3"></audio>
+<button id="beach" class="beach" onclick="alert('Sounds of the Sea!')"> 
+    <img src="sound.png" alt="Describe what the button does">
+</button>
+
+<script>
+  const audio = document.getElementById('beach');
+  const button = document.getElementById('toggleBtn');
+
+  button.addEventListener('click', () => {
+    if (audio.paused) {
+      audio.play();
+    } else {
+      audio.pause();
+    }
+  });
+</script>

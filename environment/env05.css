@@ -8,26 +8,26 @@ p {
 }
 
 
-.play-beach {
+.beach {
   background: none;
   border: none;
   padding: 0;
   cursor: pointer; 
 }
 
-.play-beach img {
+.beach img {
   display: block;
   width: 100px; 
   height: auto;
 }
 
-.play-beach {
+.beach {
   position: fixed;
   top: 50px;
   right: 50px;
   z-index: 1000; 
 }
-.play-beach:hover {
+.beach:hover {
   opacity: 0.8;
   transform: scale(1.05);
 }
